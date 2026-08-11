@@ -1,0 +1,475 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    overflow: hidden;
+    background-color: #f4f6f8;
+}
+
+
+/* =========================
+   OCULTAR CONTROLES
+========================= */
+
+input[type="radio"] {
+    display: none;
+}
+
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+.header {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 85px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 60px;
+
+    background-color: white;
+
+    border-top: 5px solid #d71920;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+
+.logo {
+    color: #d71920;
+
+    font-size: 36px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+}
+
+
+/* =========================
+   MENÚ
+========================= */
+
+nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+}
+
+nav label {
+    color: #d71920;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+nav label:hover {
+    color: #a30f16;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   PÁGINAS
+========================= */
+
+.pagina {
+    position: fixed;
+
+    top: 85px;
+    left: 0;
+
+    width: 100%;
+    height: calc(100vh - 85px);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: scale(0.97);
+
+    transition:
+        opacity 0.35s ease,
+        transform 0.35s ease,
+        visibility 0.35s ease;
+}
+
+
+/* =========================
+   INICIO
+========================= */
+
+.pagina-inicio {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.60),
+            rgba(0, 0, 0, 0.60)
+        ),
+        linear-gradient(
+            135deg,
+            #222222,
+            #555555
+        );
+
+    color: white;
+}
+
+
+/* =========================
+   MOSTRAR INICIO
+========================= */
+
+#inicio:checked ~ main .pagina-inicio {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: scale(1);
+
+    z-index: 10;
+}
+
+
+/* =========================
+   MOSTRAR MODELOS
+========================= */
+
+#modelos:checked ~ main .pagina-modelos {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: scale(1);
+
+    z-index: 10;
+}
+
+
+/* =========================
+   MOSTRAR NOSOTROS
+========================= */
+
+#nosotros:checked ~ main .pagina-nosotros {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: scale(1);
+
+    z-index: 10;
+}
+
+
+/* =========================
+   MOSTRAR CONTACTO
+========================= */
+
+#contacto:checked ~ main .pagina-contacto {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: scale(1);
+
+    z-index: 10;
+}
+
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.contenido {
+    width: 100%;
+
+    max-width: 1100px;
+
+    text-align: center;
+}
+
+.contenido h1 {
+    font-size: 60px;
+
+    margin-bottom: 20px;
+}
+
+.contenido h2 {
+    font-size: 48px;
+
+    color: #d71920;
+
+    margin-bottom: 25px;
+}
+
+.contenido p {
+    font-size: 21px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn {
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    background-color: #d71920;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 25px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #a30f16;
+
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   MODELOS
+========================= */
+
+.pagina-modelos {
+    background-color: #f4f6f8;
+}
+
+.modelos {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+
+    padding: 30px;
+
+    background-color: white;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.12);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #222;
+
+    font-size: 24px;
+
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   QUIÉNES SOMOS
+========================= */
+
+.pagina-nosotros {
+    background-color: white;
+}
+
+.texto {
+    max-width: 750px;
+
+    margin: 0 auto 20px auto;
+
+    color: #444;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   CONTACTO
+========================= */
+
+.pagina-contacto {
+    background-color: #f4f6f8;
+}
+
+form {
+    width: 100%;
+
+    max-width: 650px;
+
+    margin: 25px auto 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+input,
+textarea {
+    width: 100%;
+
+    padding: 17px;
+
+    background-color: white;
+
+    border: 1px solid #d71920;
+
+    border-radius: 10px;
+
+    font-size: 17px;
+
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border: 2px solid #d71920;
+}
+
+textarea {
+    height: 150px;
+
+    resize: none;
+}
+
+form .btn {
+    align-self: center;
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        height: 105px;
+
+        padding: 15px 20px;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    nav label {
+        font-size: 14px;
+    }
+
+    .pagina {
+        top: 105px;
+
+        height: calc(100vh - 105px);
+
+        overflow-y: auto;
+
+        padding: 25px 15px;
+    }
+
+    .contenido h1 {
+        font-size: 40px;
+    }
+
+    .contenido h2 {
+        font-size: 32px;
+    }
+
+    .contenido p {
+        font-size: 17px;
+    }
+
+    .modelos {
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+}

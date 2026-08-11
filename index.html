@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyota</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CONTROLES -->
+    <input type="radio" name="pagina" id="inicio" checked>
+    <input type="radio" name="pagina" id="modelos">
+    <input type="radio" name="pagina" id="nosotros">
+    <input type="radio" name="pagina" id="contacto">
+
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+
+        <div class="logo">
+            TOYOTA
+        </div>
+
+        <nav>
+
+            <label for="inicio">Inicio</label>
+
+            <label for="modelos">Modelos</label>
+
+            <label for="nosotros">Quiénes somos</label>
+
+            <label for="contacto">Contacto</label>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO -->
+    <main>
+
+
+        <!-- INICIO -->
+        <section class="pagina pagina-inicio">
+
+            <div class="contenido">
+
+                <h1>Bienvenido a Toyota</h1>
+
+                <p>
+                    Innovación, tecnología y confianza
+                    en cada camino.
+                </p>
+
+                <label for="modelos" class="btn">
+                    Ver modelos
+                </label>
+
+            </div>
+
+        </section>
+
+
+        <!-- MODELOS -->
+        <section class="pagina pagina-modelos">
+
+            <div class="contenido">
+
+                <h2>Nuestros modelos</h2>
+
+                <div class="modelos">
+
+                    <div class="card">
+
+                        <h3>Toyota Corolla</h3>
+
+                        <p>
+                            Elegancia, comodidad y eficiencia
+                            para todos los días.
+                        </p>
+
+                        <label for="contacto" class="btn">
+                            Contactar
+                        </label>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <h3>Toyota Hilux</h3>
+
+                        <p>
+                            Potencia y resistencia para
+                            cualquier camino.
+                        </p>
+
+                        <label for="contacto" class="btn">
+                            Contactar
+                        </label>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <h3>Toyota RAV4</h3>
+
+                        <p>
+                            Tecnología, comodidad y diseño
+                            para tus viajes.
+                        </p>
+
+                        <label for="contacto" class="btn">
+                            Contactar
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIÉNES SOMOS -->
+        <section class="pagina pagina-nosotros">
+
+            <div class="contenido">
+
+                <h2>Quiénes somos</h2>
+
+                <p class="texto">
+
+                    Toyota es una empresa reconocida
+                    mundialmente por fabricar vehículos
+                    confiables, innovadores y de alta calidad.
+
+                </p>
+
+                <p class="texto">
+
+                    Nuestro objetivo es ofrecer soluciones
+                    de movilidad combinando tecnología,
+                    seguridad, comodidad y eficiencia.
+
+                </p>
+
+                <label for="contacto" class="btn">
+                    Contáctanos
+                </label>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section class="pagina pagina-contacto">
+
+            <div class="contenido">
+
+                <h2>Contacto</h2>
+
+                <p>
+                    Completa el formulario para
+                    comunicarte con nosotros.
+                </p>
+
+                <form>
+
+                    <input
+                        type="text"
+                        placeholder="Nombre"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        placeholder="Correo electrónico"
+                        required
+                    >
+
+                    <textarea
+                        placeholder="Escribe tu mensaje"
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="btn">
+                        Enviar mensaje
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
